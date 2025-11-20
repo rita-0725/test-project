@@ -1,0 +1,16 @@
+INFO     common.recordlog:conftest.py:20 -------------接口测试开始--------------
+INFO     common.recordlog:sendrequest.py:135 接口名称：提交订单
+INFO     common.recordlog:sendrequest.py:136 请求地址：http://127.0.0.1:8787/coupApply/cms/placeAnOrder
+INFO     common.recordlog:sendrequest.py:137 请求方式：post
+INFO     common.recordlog:sendrequest.py:138 测试用例名称：提交订单·数量为0
+INFO     common.recordlog:sendrequest.py:139 请求头：{'Content-Type': 'application/json;charset=UTF-8'}
+INFO     common.recordlog:sendrequest.py:140 Cookie：None
+INFO     common.recordlog:sendrequest.py:147 请求参数：{'json': {'goods_id': '33809635011', 'number': 0, 'propertyChildIds': '2:9', 'inviter_id': '127839112', 'price': '128', 'freight_insurance': '0.0', 'discount_code': '002399', 'consignee_info': {'name': '张三', 'phone': 13800000000, 'address': '北京市海淀区西三环北路74号院4栋3单元1008'}}}
+INFO     common.recordlog:sendrequest.py:108 接口返回信息：{"error":"参数错误或必填参数为空","error_code":"9001"}
+
+ERROR    common.recordlog:apiutil.py:159 'bool' object is not subscriptable
+INFO     common.recordlog:assertions.py:170 yaml文件预期结果：[{'contains': {'error': '参数错误或必填参数为空'}}, {'contains': {'error_code': '9001'}}]
+INFO     common.recordlog:assertions.py:45 字符串包含断言成功：预期结果【参数错误或必填参数为空】,实际结果【参数错误或必填参数为空】
+INFO     common.recordlog:assertions.py:45 字符串包含断言成功：预期结果【9001】,实际结果【9001】
+INFO     common.recordlog:assertions.py:198 测试成功
+INFO     common.recordlog:conftest.py:22 -------------接口测试结束--------------
